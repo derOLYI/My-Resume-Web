@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.bgimage1 {
+    background-image:
+    url('image.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+}
+/*    animation: scrolling linear;
+    animation-timeline: view();
+    animation-range: entry 0%;
+}
+ @keyframes scrolling {
+    from {
+        opacity: 0;
+        scale: 0.5;
+    }
+    to {
+        opacity: 1;
+        scale: 1;
+    }
+} */
+
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: transparent;
+}
+.login-box {
+    position: relative;
+    width: 400px;
+    height: 450px;
+    background: white;
+    opacity: 0.8;
+    backdrop-filter: blur(10px);
+    border-color: 10px solid white;
+    border-radius: 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-box {
+    position: relative;
+    width: 310px;
+    margin: 35px 0;
+    border-bottom: 2px solid white;
+}
+.input-box label {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    color:white;
+    pointer-events: none;
+    transition: 0.5s;
+}
+.input-box input:focus~label,
+.input-box input:valid~label {
+    top: -5px;
+}
+.input-box input {
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    font-size: 1em;
+    border: none;
+    outline: none;
+    color: white;
+    padding: 0 75px 0 5px;
+}
+.input-box .icon {
+    position: absolute;
+    right: 8px;
+    color: white;
+    font-size: 1.2em;
+    line-height: 57px;
+}
+.navbar {
+    padding: 10px;
+    background: rgb(15, 15, 15);
+    opacity: 1;
+    margin-bottom: 450px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom-width: 4px;
+    border-style: solid;
+    border-bottom-color: rgb(44, 44, 44);
+}
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+
+}
+
+.navbar ul li a {
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 30px;
+    display: block;
+    justify-content: space-around;
+}
+.navbar .logo {
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    opacity: none;
+}
+
+.navbar .action_btn {
+    background: rgb(14, 14, 14);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navbar .button:hover {
+    background: whitesmoke;
+    transition: ease-in-out 0.3s;
+    transition-duration: 0.3s;
+    transition-delay: 0.1s;
+    color: black;
+}
+.navbar .button:active {
+    background: transparent;
+    color: black;
+}
+
+.button{
+    background-color: rgb(14, 14, 14);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+#home {
+    background: rgb(31, 31, 31);
+    padding: 250px;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    text-align: center;
+    color: white;
+    border-style: solid;
+    border-bottom-color: rgb(44, 44, 44);
+    border-top: none;
+    border-right: none;
+    border-left: none;
+}
+#center {
+    background: rgb(31, 31, 31);
+    padding: 250px;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    text-align: center;
+    color: white;
+}
